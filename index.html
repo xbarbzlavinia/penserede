@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integração Pense Rede</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  /* Cores da marca — ajuste os códigos HEX aqui se o manual de marca for diferente */
+  :root {
+    --ciano: #00AEC6;
+    --roxo: #6C3FA0;
+    --laranja: #F7941D;
+    --vinho: #B5495B;
+    --fundo: #141416;
+    --card: #1d1d21;
+    --texto: #ffffff;
+    --texto-suave: #d6d6dc;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Manrope', Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.5;
+  }
+
+  /* Faixa de cores da marca no topo */
+  .faixa {
+    height: 6px;
+    background: linear-gradient(90deg, var(--ciano) 0 25%, var(--roxo) 25% 50%, var(--laranja) 50% 75%, var(--vinho) 75% 100%);
+  }
+
+  header {
+    text-align: center;
+    padding: 40px 20px 8px;
+  }
+  .logo { height: 120px; width: auto; }
+  .logo-fallback {
+    display: none;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--ciano);
+    letter-spacing: -0.5px;
+  }
+
+  main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 24px 20px 64px;
+  }
+
+  section { margin-top: 48px; text-align: center; }
+
+  h1 {
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    font-weight: 800;
+    margin-bottom: 18px;
+  }
+  h2 {
+    font-size: clamp(1.3rem, 3vw, 1.8rem);
+    font-weight: 800;
+    margin-bottom: 16px;
+    color: var(--ciano);
+  }
+
+  .intro {
+    font-size: clamp(1.05rem, 2.4vw, 1.4rem);
+    font-weight: 500;
+    color: var(--texto-suave);
+    max-width: 780px;
+    margin: 0 auto 28px;
+  }
+
+  .video {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #000;
+    border: 2px solid var(--card);
+    box-shadow: 0 10px 30px rgba(0,0,0,.45);
+  }
+  .video iframe {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    border: 0;
+  }
+
+  .bloco-lgpd {
+    margin-top: 56px;
+    text-align: center;
+  }
+  .bloco-lgpd p {
+    font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+    font-weight: 700;
+    max-width: 780px;
+    margin: 0 auto;
+  }
+  .divisor {
+    height: 4px;
+    max-width: 780px;
+    margin: 28px auto;
+    border: 0;
+    border-radius: 4px;
+    background: #3a3a40;
+  }
+  .btn-cert {
+    display: inline-block;
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: var(--texto);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: color .2s, background .2s;
+  }
+  .btn-cert:hover, .btn-cert:focus { color: var(--laranja); background: rgba(247,148,29,.08); }
+
+  .alt-link {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: .9rem;
+    color: var(--texto-suave);
+    text-underline-offset: 3px;
+  }
+  .alt-link:hover { color: var(--ciano); }
+
+  footer {
+    text-align: center;
+    padding: 24px 20px 40px;
+    font-size: .85rem;
+    color: #8d8d96;
+  }
+
+  @media (max-width: 600px) {
+    .logo { height: 90px; }
+    section { margin-top: 36px; }
+  }
+</style>
+</head>
+<body>
+  <div class="faixa"></div>
+
+  <header>
+    <!-- Coloque o arquivo da logo na mesma pasta deste HTML com o nome logo-pense-rede.png -->
+    <img class="logo" src="logo-pense-rede.png" alt="Pense Rede"
+         onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+    <div class="logo-fallback">pense rede</div>
+  </header>
+
+  <main>
+    <!-- 1. Integração -->
+    <section>
+      <h1>Seja Bem-Vindo(a) à Integração Pense Rede!</h1>
+      <p class="intro">
+        É muito importante a sua atenção em assistir este vídeo por completo para que não haja nenhuma dúvida posterior à sua entrada na empresa. Aqui estão todas as informações necessárias para que tenhamos um ótimo trabalho em conjunto!
+      </p>
+      <div class="video">
+        <iframe src="https://drive.google.com/file/d/1bDF9_trvP-DcmX5NISRY9iQoQgLDHmt-/preview"
+                title="Integração Pense Rede" allow="autoplay; fullscreen" allowfullscreen></iframe>
+      </div>
+      <a class="alt-link" href="https://drive.google.com/file/d/1bDF9_trvP-DcmX5NISRY9iQoQgLDHmt-/view" target="_blank" rel="noopener">Vídeo não carregou? Abrir no Google Drive</a>
+    </section>
+
+    <!-- 2. Texto + link do certificado LGPD -->
+    <div class="bloco-lgpd">
+      <p>A seguir, assista aos treinamentos de 'Ergonomia para Escritório' e 'LGPD'. O treinamento de LGPD conta com emissão de certificado, disponível no link abaixo.</p>
+      <hr class="divisor">
+      <a class="btn-cert" href="https://security-lgpd.memberkit.com.br/invites/QA19WQ/join" target="_blank" rel="noopener">CERTIFICADO - LGPD</a>
+    </div>
+
+    <!-- 3. LGPD (logo após o certificado) -->
+    <section>
+      <h2>Treinamento LGPD</h2>
+      <div class="video">
+        <iframe src="https://drive.google.com/file/d/1vJqAyHQ8s3yG6_kegyaT4tJ8C4GcSk0L/preview"
+                title="Treinamento LGPD" allow="autoplay; fullscreen" allowfullscreen></iframe>
+      </div>
+      <a class="alt-link" href="https://drive.google.com/file/d/1vJqAyHQ8s3yG6_kegyaT4tJ8C4GcSk0L/view" target="_blank" rel="noopener">Vídeo não carregou? Abrir no Google Drive</a>
+    </section>
+
+    <!-- 4. Ergonomia -->
+    <section>
+      <h2>Treinamento de Ergonomia</h2>
+      <div class="video">
+        <iframe src="https://drive.google.com/file/d/1awe4vnXQVi7tHBpteWHb-SRpmSFAmaW0/preview"
+                title="Treinamento de Ergonomia" allow="autoplay; fullscreen" allowfullscreen></iframe>
+      </div>
+      <a class="alt-link" href="https://drive.google.com/file/d/1awe4vnXQVi7tHBpteWHb-SRpmSFAmaW0/view" target="_blank" rel="noopener">Vídeo não carregou? Abrir no Google Drive</a>
+    </section>
+  </main>
+
+  <footer>© Pense Rede</footer>
+</body>
+</html>
